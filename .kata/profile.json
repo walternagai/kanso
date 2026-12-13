@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "commit": "b3bb4bbacc0c26d11d2621160ab7dcfb068fd8b1",
+  "profile": {
+    "profile": "M",
+    "prod_loc": 4240,
+    "prod_files": 94,
+    "test_files": 29,
+    "stacks": [
+      "typescript"
+    ],
+    "verification": "partial",
+    "gate": null,
+    "commands_declared": false
+  }
+}
